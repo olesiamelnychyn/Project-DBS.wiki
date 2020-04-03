@@ -93,7 +93,7 @@ Môžeme vyhľadávať reštaurácii podľa:
 Pomocou uzávierok a rezervácií aplikácia poskytuje údaje o prijme za mesiac, a pomocou výdavok na produkty a mzdu pre zamestnancov – o výdavkoch. Takým spôsobom môžeme pozrieť ktorá pobočka prináša naviac zisku. 
  
 Logicky model 
- [![N|Solid](img/ER Diagram.png)]
+![](img/ER Diagram.png)
  
 Fyzicky model 
   [![N|Solid](img/Physical Diagram.png)]

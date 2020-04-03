@@ -21,6 +21,7 @@ Súborom na spustenie aplikácií je GUI.py.
  
 ## 1. Sprava zamestnancov 
 Verzia: v1.0 
+
 Scenár: 1 
 
 Prostredníctvom tejto aplikácie sa uskutočňuje kontrola nad zamestnancami reštauračnej sieti. Hlavnou cieľov tohto scenára je manažment zamestnancov, a to je:  

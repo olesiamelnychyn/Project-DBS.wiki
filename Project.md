@@ -92,14 +92,14 @@ Môžeme vyhľadávať reštaurácii podľa:
 
 Pomocou uzávierok a rezervácií aplikácia poskytuje údaje o prijme za mesiac, a pomocou výdavok na produkty a mzdu pre zamestnancov – o výdavkoch. Takým spôsobom môžeme pozrieť ktorá pobočka prináša naviac zisku. 
  
-Logicky model 
+# Logicky model 
 ![](https://github.com/olesiamelnychyn/Project-DBS/blob/master/img/ER%20Diagram.png?raw=true)
  
-Fyzicky model 
+# Fyzicky model 
 ![N|Solid](https://github.com/olesiamelnychyn/Project-DBS/blob/master/img/Physical%20Diagram.png)
  
-POZNAMKA:  
-Vzťah medzi employee a reservation: pre každú rezerváciu je určená skupina ľudí, ktoré bude pracovať na nej.  
-Vzťah medzi meal a reservation: každá rezervácia ma dočasne dohodnuté menu 
+> POZNAMKA:  
+> Vzťah medzi employee a reservation: pre každú rezerváciu je určená skupina ľudí, ktoré bude pracovať na nej.  
+> Vzťah medzi meal a reservation: každá rezervácia ma dočasne dohodnuté menu 
 
 
